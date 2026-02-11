@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F49302BB-A7FD-4E05-8C48-3CAE7FABB413}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>AracKiralama</RootNamespace>
+    <AssemblyName>AracKiralama</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Arac.cs" />
+    <Compile Include="AracEkleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AracEkleForm.Designer.cs">
+      <DependentUpon>AracEkleForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AracListeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AracListeForm.Designer.cs">
+      <DependentUpon>AracListeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AracSilForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AracSilForm.Designer.cs">
+      <DependentUpon>AracSilForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KiralamaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KiralamaForm.Designer.cs">
+      <DependentUpon>KiralamaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Kiralanan.cs" />
+    <Compile Include="Musteri.cs" />
+    <Compile Include="MusteriAracAramaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MusteriAracAramaForm.Designer.cs">
+      <DependentUpon>MusteriAracAramaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MusteriGirisForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MusteriGirisForm.Designer.cs">
+      <DependentUpon>MusteriGirisForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MusteriKayıtForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MusteriKayıtForm.Designer.cs">
+      <DependentUpon>MusteriKayıtForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MusteriListeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MusteriListeForm.Designer.cs">
+      <DependentUpon>MusteriListeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OdemeSistemi.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Veritabani.cs" />
+    <Compile Include="YetkiliGirisForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="YetkiliGirisForm.Designer.cs">
+      <DependentUpon>YetkiliGirisForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="YetkiliPanelForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="YetkiliPanelForm.Designer.cs">
+      <DependentUpon>YetkiliPanelForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AracEkleForm.resx">
+      <DependentUpon>AracEkleForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AracListeForm.resx">
+      <DependentUpon>AracListeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AracSilForm.resx">
+      <DependentUpon>AracSilForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KiralamaForm.resx">
+      <DependentUpon>KiralamaForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MusteriAracAramaForm.resx">
+      <DependentUpon>MusteriAracAramaForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MusteriGirisForm.resx">
+      <DependentUpon>MusteriGirisForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MusteriKayıtForm.resx">
+      <DependentUpon>MusteriKayıtForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MusteriListeForm.resx">
+      <DependentUpon>MusteriListeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="YetkiliGirisForm.resx">
+      <DependentUpon>YetkiliGirisForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="YetkiliPanelForm.resx">
+      <DependentUpon>YetkiliPanelForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\{772869E9-5DF6-4DA9-991C-5BB83B375C68}1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\{E3360A79-8BFF-4CCC-8D48-88B4DBE957CE}1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\{7EB4DC36-CF09-4D3E-B551-CD2245168C9B}1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\{CB31CE37-E5A5-483C-AC4D-604D191E5A0E}.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\{7F9182DE-BBA9-4795-A130-2946224E5F93}.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
